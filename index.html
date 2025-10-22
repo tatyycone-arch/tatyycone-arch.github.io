@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoja de Vida - Brithany Tatiana Castillo Sánchez</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      background-color: #ffe6f2;
+      margin: 0;
+    }
+
+    /* Panel lateral */
+    .sidebar {
+      width: 320px;
+      background-color: #ff66b2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      min-height: 100vh;
+    }
+
+    .profile img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 4px solid white;
+      object-fit: cover;
+    }
+
+    .profile h2 {
+      font-size: 20px;
+      margin-top: 15px;
+      line-height: 1.3;
+    }
+
+    .contact {
+      margin-top: 30px;
+    }
+
+    .contact h3, .links h3 {
+      background-color: white;
+      color: #ff66b2;
+      padding: 8px;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    .contact p, .links a {
+      font-size: 14px;
+      color: white;
+      text-decoration: none;
+      display: block;
+      margin: 8px 0;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Contenido principal */
+    .main {
+      flex: 1;
+      background-color: #fff;
+      padding: 40px;
+      color: #333;
+    }
+
+    h1, h2 {
+      color: #ff3399;
+    }
+
+    .divider {
+      height: 3px;
+      background-color: #ff66b2;
+      margin-bottom: 15px;
+      width: 80px;
+    }
+
+    ul {
+      line-height: 1.8;
+    }
+
+    .projects-section {
+      margin-top: 30px;
+    }
+
+    .project-item {
+      background-color: #fff0f7;
+      border-left: 5px solid #ff66b2;
+      padding: 10px 15px;
+      margin-bottom: 10px;
+      border-radius: 6px;
+    }
+
+    .project-item a {
+      color: #ff3399;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .project-item a:hover {
+      text-decoration: underline;
+    }
+
+    /* Botones de pestañas */
+    .tab-buttons {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+
+    .tab-buttons button {
+      background-color: #ff66b2;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .tab-buttons button:hover {
+      background-color: #ff3385;
+    }
+
+    .tab-content {
+      display: none;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Panel lateral -->
+  <div class="sidebar">
+    <div class="profile">
+      <img src="https://i.ibb.co/Tx6ZY4tz/Whats-App-Image-2025-10-12-at-7-02-10-PM.jpg" alt="Brithany Tatiana Castillo Sánchez">
+      <h2>BRITHANY TATIANA<br>CASTILLO SÁNCHEZ</h2>
+    </div>
+
+    <div class="contact">
+      <h3>DATOS DE CONTACTO</h3>
+      <p>📍 Tulcán – Ecuador</p>
+      <p>📞 0995029480</p>
+      <p>✉️ tatyycone@gmail.com</p>
+    </div>
+
+    <div class="links">
+      <h3>LINKS EXTERNOS</h3>
+      <a href="https://drive.google.com/file/d/10iZySma_Wa8sKTyvrMbudsLRGuyb7BqA/view?usp=drive_link" target="_blank">📄 Hoja de Vida</a>
+      <a href="https://www.linkedin.com/in/tatiana-castillo-6a42ab38a" target="_blank">💼 LinkedIn</a>
+    </div>
+  </div>
+
+  <!-- Contenido principal -->
+  <div class="main">
+    <h1>Biografía</h1>
+    <div class="divider"></div>
+
+    <p>
+      Brithany Tatiana Castillo obtuvo en 2025 el título de Ingeniera en Logística y Transporte por la Universidad Politécnica Estatal del Carchi, Ecuador.
+    </p>
+    <p>
+      Durante su formación académica, se especializó en optimización de procesos logísticos, gestión integral del transporte, y administración estratégica de la cadena de suministro, desarrollando un enfoque sólido en eficiencia operativa y sostenibilidad empresarial.
+    </p>
+    <p>
+      Ha participado y liderado diversos proyectos de mejora operativa en empresas del sector transporte y distribución, donde ha aplicado herramientas digitales, análisis de datos y metodologías innovadoras para optimizar procesos, reducir costos logísticos y mejorar el rendimiento de la cadena de suministro.
+    </p>
+
+    <h2>Intereses Profesionales</h2>
+    <div class="divider"></div>
+    <ul>
+      <li>Optimización de procesos logísticos</li>
+      <li>Gestión del transporte y distribución</li>
+      <li>Cadena de suministro sostenible</li>
+      <li>Digitalización y automatización logística</li>
+      <li>Análisis de datos logísticos</li>
+      <li>Logística 4.0</li>
+      <li>Estrategias de eficiencia operativa</li>
+    </ul>
+
+    <!-- Portafolio -->
+    <div class="projects-section">
+      <h2>Portafolio de Proyectos</h2>
+      <div class="divider"></div>
+
+      <div class="tab-buttons">
+        <button onclick="openTab('proyectos')">Proyectos</button>
+        <button onclick="openTab('cursos')">Cursos</button>
+        <button onclick="openTab('congresos')">Congresos</button>
+      </div>
+
+      <div id="proyectos" class="tab-content active">
+        <div class="project-item">
+          <strong>2025 - Logística inversa en la cadena de suministro del palmito ecuatoriano</strong><br>
+          <em>Brithany Castillo - Universidad Politécnica Estatal del Carchi</em><br>
+          <a href="https://drive.google.com/file/d/1TM6UyR-pTqwJtzNvqdsLtF9HuumLWzJ8/view?usp=sharing" target="_blank">Ver Proyecto</a>
+        </div>
+
+        <div class="project-item">
+          <strong>2024 - Proyecto de Entornos Virtuales y Desarrollo de Habilidades Prácticas en el Sector de Transporte de Carga Pesada</strong><br>
+          <em>Rol: Colaboradora<br>
+          Institución: Empresas de Transporte Pesado de Tulcán.<br>
+          Proyecto de vinculación con la sociedad.<br>
+          Abril - Julio 2024</em>
+        </div>
+      </div>
+
+      <div id="cursos" class="tab-content">
+        <p>—</p>
+      </div>
+
+      <div id="congresos" class="tab-content">
+        <div class="project-item">
+          <strong>VII Congreso Internacional de Ingenierías — Retos y Contribución al Cumplimiento de los Objetivos de Desarrollo Sostenible (ODS)</strong><br>
+          <em>Rol: Asistente<br>
+          Institución: Universidad Politécnica Estatal del Carchi.<br>
+          Octubre 2025</em>
+        </div>
+
+        <div class="project-item">
+          <strong>VIII Congreso Internacional de Ciencias Económicas y Sociales de Innovación y Cultura</strong><br>
+          <em>Rol: Asistente<br>
+          Institución: Universidad Politécnica Estatal del Carchi.<br>
+          Mayo 2025</em>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openTab(tabId) {
+      const tabs = document.querySelectorAll('.tab-content');
+      tabs.forEach(tab => tab.classList.remove('active'));
+      document.getElementById(tabId).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
